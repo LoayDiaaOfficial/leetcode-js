@@ -1,0 +1,14 @@
+{
+  "name": "leetcode-js",
+  "version": "1.0.0",
+  "description": "Local practice setup for testing LeetCode solutions with Node's built-in test runner",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "new": "node scripts/new.js"
+  }
+}
